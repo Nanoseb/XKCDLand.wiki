@@ -13,3 +13,5 @@ So, how would A. Square travel through the seas? If there was such a thing as 'w
 
 I imagine that A. Square would wiggle inside the boat in a regular pattern, changing patterns to change the wiggling motion and thus to move one way or the other.
 
+### Anecdotes
+There are around 200 borders...
