@@ -2,6 +2,14 @@
 Based on xkcd #721, xkcd #256 and Flatland (http://www.gutenberg.org/files/201/201-h/201-h.htm)
 Some influence of 'a dark room' cannot be denied either ;)
 
+## Potential problems
+If you get this error:
+` File "/usr/lib/python2.7/dist-packages/PIL/Image.py", line 528, in __getattr__
+    raise AttributeError(name)
+AttributeError: __exit__
+`
+upgrade your version of PILLOW with
+`pip install PILLOW --upgrade`
 
 ## Development anecdotes
 ### A in a boat
