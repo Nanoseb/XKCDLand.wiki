@@ -13,5 +13,11 @@ So, how would A. Square travel through the seas? If there was such a thing as 'w
 
 I imagine that A. Square would wiggle inside the boat in a regular pattern, changing patterns to change the wiggling motion and thus to move one way or the other.
 
-### Anecdotes
+### Borders
 There are around 200 borders...
+
+### A. Square speaking on Rain
+ * "...Moreover, the rain (which falls at stated intervals) coming always from the North..."
+ * "... houses, which of course have their side-walls running for the most part North and South, so that the roofs may keep off the rain from the North ..."
+ * "... the manner in which the rain originates in the intervals between our various zones, so that the northern regions do not intercept the moisture from falling on the southern..."
+ * "... The pattering of the rain had long ago announced nightfall;..."
