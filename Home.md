@@ -29,3 +29,11 @@ There are around 200 borders...
  * "... houses, which of course have their side-walls running for the most part North and South, so that the roofs may keep off the rain from the North ..."
  * "... the manner in which the rain originates in the intervals between our various zones, so that the northern regions do not intercept the moisture from falling on the southern..."
  * "... The pattering of the rain had long ago announced nightfall;..."
+
+### Women and men and social hirarcy
+
+We decided to leave the characters of Flatland gender neutral, getting rid of line women murdering with their butts and making them two dimensional as well. However, we are inconsistent and did not modernise the corners based hierarchical structure...
+
+### Pygame
+
+Writing a game in pygame was rather easy. Deploying it  - not so much.
